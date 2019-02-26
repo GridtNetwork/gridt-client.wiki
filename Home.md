@@ -1,1 +1,1 @@
-Welcome to the gridt-client wiki!
+We’re developing a non-profit, open source social application that inspires discipline, leadership and ‘grit’ in its users. The Gridt is designed as a new type of network that starts, grows and connects social movements.
