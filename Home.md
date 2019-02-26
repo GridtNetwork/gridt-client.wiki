@@ -1,3 +1,3 @@
-We’re developing a non-profit, open source social application that inspires discipline, leadership and ‘grit’ in its users. The Gridt is designed as a new type of network that starts, grows and connects social movements.
+We’re developing a non-profit, open source social application that inspires discipline, leadership and ‘grit’ in its users. The Gridt [network](https://github.com/GridtNetwork/gridt-client/wiki/The-Gridt-Network) is designed as a new type of network that starts, grows and connects social movements.
 
 Gridt is a social tool that connects you to people who share your goal to undertake a specific action, regardless of what it may be. It shows you that you are not alone in your aspirations and allows you to follow and lead others in acquiring desirable habits and losing unwanted ones. By sharing their own actions and seeing those of their peers, people on the Gridt provide each other with support and a permanent social incentive to take action.
